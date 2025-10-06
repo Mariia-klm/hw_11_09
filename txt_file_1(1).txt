@@ -1,0 +1,13 @@
+cat
+computer
+sun
+football
+dog
+mountain
+tree
+language
+sky
+internet
+pen
+elephant
+car
